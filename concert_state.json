@@ -21,8 +21,6 @@
     "https://bilet.bilkent.edu.tr/bilet/3376/mssf-balkon1": [
       "F1",
       "F2",
-      "F20",
-      "F21",
       "F3",
       "F4"
     ],
@@ -39,7 +37,9 @@
       "A26",
       "A3",
       "A4",
-      "A5"
+      "A5",
+      "E1",
+      "E2"
     ]
   }
 }
