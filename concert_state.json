@@ -2,14 +2,14 @@
   "failed_runs": 0,
   "free_seats": {
     "https://bilet.bilkent.edu.tr/bilet/3375/mssf-balkon1": [
+      "F15",
+      "F16",
       "F17",
       "F18",
       "F19",
       "F20",
       "F21",
       "F24",
-      "F25",
-      "F26",
       "F27",
       "F28",
       "F29"
@@ -31,7 +31,6 @@
       "A25",
       "A26",
       "A5",
-      "E1",
       "E2"
     ]
   }
