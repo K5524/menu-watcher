@@ -14,11 +14,11 @@
     ],
     "https://bilet.bilkent.edu.tr/bilet/3376/mssf-balkon2": [],
     "https://bilet.bilkent.edu.tr/bilet/3376/mssf-salon": [
+      "A24",
+      "A25",
+      "A26",
       "B5",
-      "G10",
-      "G11",
-      "G12",
-      "G13"
+      "G10"
     ]
   }
 }
