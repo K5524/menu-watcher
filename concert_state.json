@@ -7,14 +7,15 @@
       "A13",
       "D12"
     ],
-    "https://bilet.bilkent.edu.tr/bilet/3375/mssf-balkon2": [],
+    "https://bilet.bilkent.edu.tr/bilet/3375/mssf-balkon2": [
+      "J5",
+      "J6",
+      "J7"
+    ],
     "https://bilet.bilkent.edu.tr/bilet/3375/mssf-salon": [
-      "B17",
-      "F3",
-      "N9"
+      "B17"
     ],
     "https://bilet.bilkent.edu.tr/bilet/3376/mssf-balkon1": [
-      "D15",
       "D16"
     ],
     "https://bilet.bilkent.edu.tr/bilet/3376/mssf-balkon2": [],
